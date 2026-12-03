@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Концепты дизайна — ЦСПП и научный журнал «Контекст»</title>
+  <meta name="description" content="Интерактивный прототип дизайна: сайт Центра социально-политологического прогнозирования (center-spp.ru) и электронный научный журнал «Контекст» (journal-kontekst.ru)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Концепты дизайна — ЦСПП и журнал «Контекст»" />
+  <meta property="og:description" content="Три варианта дизайна для сайта Центра и электронного научного журнала «Контекст» в интерактивном прототипе (десктоп и мобильная версия)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181D'/%3E%3Cpolygon points='10,32 32,0 32,14 20,32' fill='%237A1624'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./assets/fonts.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#app" class="skip-link">Перейти к основному содержанию</a>
+
+  <div id="studio-bar" class="studio-bar">
+    <div class="studio-bar-top">
+      <div class="studio-brand">
+        <span class="studio-dot" aria-hidden="true"></span>
+        <strong id="studio-title">Дизайн-студия концептов</strong>
+        <span class="studio-sep" aria-hidden="true">·</span>
+        <span class="studio-sub" id="studio-sub">6 направлений · Центр + «Контекст»</span>
+      </div>
+
+      <div class="studio-controls">
+        <div class="studio-seg" id="screen-switcher" role="group" aria-label="Выбор экрана">
+          <button type="button" data-screen="center" aria-pressed="true" class="is-active">1. Сайт Центра</button>
+          <button type="button" data-screen="journal" aria-pressed="false">2. Журнал «Контекст»</button>
+          <button type="button" data-screen="article" aria-pressed="false">3. Статья</button>
+        </div>
+
+        <div class="studio-seg vp-only-desktop" id="viewport-switcher" role="group" aria-label="Размер экрана">
+          <button type="button" data-vp="desktop" aria-pressed="true" class="is-active">Десктоп</button>
+          <button type="button" data-vp="mobile" aria-pressed="false">390px</button>
+        </div>
+
+        <button type="button" id="toggle-client-mode" class="studio-ghost-btn" title="Переключить между 6 внутренними концептами и чистым показом 3 финалистов для Риты">
+          Режим для Риты (Топ-3)
+        </button>
+
+        <button type="button" id="toggle-studio-hide" class="studio-ghost-btn" title="Свернуть панель для чистого просмотра">
+          Свернуть
+        </button>
+      </div>
+    </div>
+
+    <div class="studio-concepts" id="concept-switcher" role="group" aria-label="Выбор варианта дизайна"></div>
+    <div class="studio-meta" id="concept-meta"></div>
+  </div>
+
+  <button type="button" id="studio-restore-btn" class="studio-restore-btn" hidden>
+    Выбор дизайна
+  </button>
+
+  <main id="stage" class="stage">
+    <div id="preview-shell" class="preview-shell">
+      <div id="app" data-concept="c1"></div>
+    </div>
+  </main>
+
+  <div id="mobile-drawer" class="drawer-backdrop" hidden></div>
+  <div id="modal-root" class="modal-backdrop" hidden></div>
+  <div id="secondary-modal-root" class="modal-backdrop modal-backdrop-top" hidden></div>
+  <div id="cookie-banner" class="cookie-banner" hidden role="region" aria-label="Уведомление о файлах cookie"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
