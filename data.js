@@ -193,7 +193,7 @@ export const CENTER_DATA = {
     { value: '2008', label: 'Год основания Центра' },
     { value: '18+', label: 'Лет научной и проектной работы' },
     { value: 'ДПО', label: 'Переподготовка и практика студентов' },
-    { value: '2026', label: 'Учредитель журнала «Контекст»' }
+    { value: '2027', label: 'Запуск журнала «Контекст»' }
   ],
   directions: [
     {
@@ -267,8 +267,8 @@ export const CENTER_DATA = {
       date: '02 ДЕК 2026',
       tag: 'Журнал «Контекст»',
       isEvent: false,
-      title: 'Вышел первый выпуск электронного научного журнала «Контекст» (Том 1, № 1, 2026)',
-      excerpt: 'Опубликованы научные статьи по политологии, международным отношениям и отечественной истории. Полные тексты PDF и метаданные RU/EN открыты на сайте журнала.',
+      title: 'Готовится первый выпуск электронного научного журнала «Контекст» (№ 1, 2027)',
+      excerpt: 'Формируется портфель первого выпуска по истории, мировой экономике, политологии и социально-политической философии. Полные тексты PDF и метаданные RU/EN будут открыты на сайте журнала.',
       img: './assets/img/conf-2018-2.jpg'
     },
     {
@@ -357,7 +357,7 @@ export const JOURNAL_DATA = {
       { label: 'О журнале и учредителе', action: 'modal:j-about' }
     ],
     currentIssueLabel: 'Текущий выпуск',
-    currentIssueTitle: 'Том 1, № 1 (2026)',
+    currentIssueTitle: '№ 1 (2027)',
     currentIssueTheme: 'Политические институты, международные отношения и историческая память в XXI веке',
     sections: [
       {
@@ -398,7 +398,7 @@ export const JOURNAL_DATA = {
       { label: 'About & Founder', action: 'modal:j-about' }
     ],
     currentIssueLabel: 'Current Issue',
-    currentIssueTitle: 'Vol. 1, No. 1 (2026)',
+    currentIssueTitle: 'No. 1 (2027)',
     currentIssueTheme: 'Political Institutions, International Relations, and Historical Memory in the 21st Century',
     sections: [
       {
@@ -742,9 +742,9 @@ export const INFO_MODALS = {
     eyebrow: 'АРХИВ ВЫПУСКОВ',
     title: 'Все выпуски журнала «Контекст»',
     body: `
-      <p><strong>2026 год · Том 1</strong></p>
+      <p><strong>2027 год · Том 1</strong></p>
       <ul>
-        <li><strong>Том 1, № 1 (2026)</strong> — «Политические институты, международные отношения и историческая память в XXI веке» (3 образца статей · PDF выпуска).</li>
+        <li><strong>№ 1 (2027)</strong> — «Политические институты, международные отношения и историческая память в XXI веке» (3 образца статей · PDF выпуска).</li>
       </ul>
       <p style="font-size:13px; color:#59616E;">Все последующие тома и выпуски автоматически группируются по годам с постатейным доступом и стабильными URL для Google Scholar и DOI.</p>
     `
@@ -861,9 +861,9 @@ export const INFO_MODALS_EN = {
     eyebrow: 'ISSUE ARCHIVES',
     title: 'All Issues of Kontekst',
     body: `
-      <p><strong>2026 · Volume 1</strong></p>
+      <p><strong>2027 · Volume 1</strong></p>
       <ul>
-        <li><strong>Vol. 1, No. 1 (2026)</strong> — "Political Institutions, International Relations, and Historical Memory in the 21st Century" (3 sample papers · full-issue PDF).</li>
+        <li><strong>No. 1 (2027)</strong> — "Political Institutions, International Relations, and Historical Memory in the 21st Century" (3 sample papers · full-issue PDF).</li>
       </ul>
       <p style="font-size:13px; color:#59616E;">All future volumes and issues are grouped chronologically by year with stable article URLs for Google Scholar and CrossRef DOI indexing.</p>
     `

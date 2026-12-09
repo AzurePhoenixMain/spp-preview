@@ -96,17 +96,14 @@ const ICONS = {
    BESPOKE PAIRED SVG LOGOS (DISTINCT CENTER + KONTEKST PER CONCEPT)
    ========================================================================== */
 function renderLogoMark(concept, site) {
+  if (site === 'center') {
+    const cls = concept === 'c6' ? 'brand-logo-img brand-logo-img-lg' : 'brand-logo-img';
+    return `<img src="./assets/img/logo-cspp-mark.png" alt="Логотип ЦСПП" class="${cls}" />`;
+  }
   const accent = 'var(--accent)';
   const ink = 'var(--ink)';
   if (concept === 'c1') {
-    // Architectural monolith sliced by upward forecasting vector (Center) / framed K-wedge (Journal)
-    return site === 'center'
-      ? `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-          <rect x="3" y="4" width="13" height="30" fill="${ink}"/>
-          <polygon points="10,34 35,4 35,16 20,34" fill="${accent}"/>
-          <rect x="26" y="23" width="9" height="11" fill="${ink}"/>
-        </svg>`
-      : `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+    return `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
           <rect x="2" y="2" width="34" height="34" fill="none" stroke="${ink}" stroke-width="2.2"/>
           <rect x="8" y="8" width="5" height="22" fill="${ink}"/>
           <polygon points="13,19 29,8 29,15 18,22" fill="${accent}"/>
@@ -114,15 +111,7 @@ function renderLogoMark(concept, site) {
         </svg>`;
   }
   if (concept === 'c2') {
-    // Oxford double-rule cartouche (claret Center / ivory framed Journal)
-    return site === 'center'
-      ? `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-          <rect x="1" y="1" width="36" height="36" fill="${accent}"/>
-          <rect x="4.5" y="4.5" width="29" height="29" fill="none" stroke="#FAF6F0" stroke-width="1"/>
-          <path d="M11 27 V11 H15 V27 M19 27 A11 11 0 0 1 28 16" fill="none" stroke="#FAF6F0" stroke-width="1.8"/>
-          <circle cx="25" cy="13" r="2.2" fill="#FAF6F0"/>
-        </svg>`
-      : `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+    return `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
           <rect x="1.5" y="1.5" width="35" height="35" fill="#FAF6F0" stroke="${accent}" stroke-width="1.6"/>
           <rect x="5" y="5" width="28" height="28" fill="none" stroke="${accent}" stroke-width="0.8" opacity="0.6"/>
           <line x1="13" y1="10" x2="13" y2="28" stroke="${ink}" stroke-width="2.2"/>
@@ -130,54 +119,25 @@ function renderLogoMark(concept, site) {
         </svg>`;
   }
   if (concept === 'c6') {
-    // Vector path-drawn colophon monograms (no live font baseline drift!)
-    return site === 'center'
-      ? `<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-          <rect x="0" y="0" width="40" height="40" fill="${ink}"/>
-          <rect x="0" y="0" width="8" height="40" fill="${accent}"/>
-          <path d="M15 10 H18.5 V26 H27.5 V10 H31 V26 H33.5 V32 H30.5 V29 H15 Z" fill="#FAF9F6"/>
-        </svg>`
-      : `<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+    return `<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
           <rect x="0" y="0" width="40" height="40" fill="${accent}"/>
           <rect x="0" y="0" width="8" height="40" fill="${ink}"/>
           <path d="M15 10 H18.8 V18.5 L27.5 10 H32.2 L23 19.2 L32.8 30 H27.8 L18.8 20.5 V30 H15 Z" fill="#FAF9F6"/>
         </svg>`;
   }
   if (concept === 'c3') {
-    return site === 'center'
-      ? `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-          <rect x="2" y="3" width="6" height="30" fill="${accent}"/>
-          <rect x="12" y="3" width="20" height="7" fill="${ink}"/>
-          <rect x="12" y="14" width="14" height="7" fill="${ink}" opacity="0.78"/>
-          <rect x="12" y="25" width="20" height="8" fill="${accent}"/>
-        </svg>`
-      : `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+    return `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
           <rect x="2" y="3" width="6" height="30" fill="${ink}"/>
           <polygon points="12,18 30,3 34,3 17,18 34,33 30,33" fill="${accent}"/>
         </svg>`;
   }
   if (concept === 'c4') {
-    // Bold faceted hexagon (homage to legacy mark)
-    return site === 'center'
-      ? `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
-          <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="${accent}"/>
-          <polygon points="19,7 29,12.5 29,25.5 19,31 9,25.5 9,12.5" fill="none" stroke="#fff" stroke-width="1.6"/>
-          <line x1="19" y1="7" x2="19" y2="31" stroke="#fff" stroke-width="1.6"/>
-        </svg>`
-      : `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+    return `<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
           <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="none" stroke="${accent}" stroke-width="2.4"/>
           <path d="M14 11 H17 V18 L24 11 H27.5 L20.5 18.5 L28 27 H24.2 L17 19.5 V27 H14 Z" fill="${ink}"/>
         </svg>`;
   }
-  // C5 VAK portal crest
-  return site === 'center'
-    ? `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
-        <rect x="3" y="3" width="30" height="30" fill="none" stroke="${accent}" stroke-width="2.2"/>
-        <line x1="10" y1="11" x2="26" y2="11" stroke="${ink}" stroke-width="2"/>
-        <line x1="10" y1="18" x2="22" y2="18" stroke="${accent}" stroke-width="2"/>
-        <line x1="10" y1="25" x2="26" y2="25" stroke="${ink}" stroke-width="2"/>
-      </svg>`
-    : `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+  return `<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
         <path d="M4 7h11c2 0 3 1 3 3v19c0-1.5-1.5-2.5-3-2.5H4V7zm28 0H21c-2 0-3 1-3 3v19c0-1.5 1.5-2.5 3-2.5h11V7z" fill="none" stroke="${accent}" stroke-width="2"/>
         <line x1="18" y1="10" x2="18" y2="29" stroke="${ink}" stroke-width="1.8"/>
       </svg>`;
@@ -451,7 +411,7 @@ function renderCenterHero() {
             </div>
             <div style="border-top:1px solid var(--ink); padding-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:14px;">
               <div><div class="serif" style="font-size:28px; font-weight:700; color:var(--accent);">2008</div><div class="mono" style="font-size:11px;">ГОД ОСНОВАНИЯ</div></div>
-              <div><div class="serif" style="font-size:28px; font-weight:700; color:var(--accent);">2026</div><div class="mono" style="font-size:11px;">ЖУРНАЛ «КОНТЕКСТ»</div></div>
+              <div><div class="serif" style="font-size:28px; font-weight:700; color:var(--accent);">2027</div><div class="mono" style="font-size:11px;">ЖУРНАЛ «КОНТЕКСТ»</div></div>
             </div>
           </div>
         </div>
@@ -805,21 +765,10 @@ function renderIssueCover(compact = false) {
   const lang = getUiLang();
   const j = JOURNAL_DATA[lang];
   const c = state.concept;
-  const coverMod = c === 'c2' || c === 'c4' ? 'issue-cover-c2' : c === 'c6' ? 'issue-cover-c6' : '';
+  const coverMod = c === 'c6' ? 'issue-cover-real-c6' : c === 'c2' ? 'issue-cover-real-c2' : '';
   return `
-    <div class="issue-cover ${coverMod}" style="${compact ? 'width:190px;' : ''}">
-      ${c === 'c1' ? `<div class="issue-cover-c1-slice"></div>` : ''}
-      <div class="issue-cover-top">
-        <div class="issue-cover-name">${j.name}</div>
-        <div class="issue-cover-sub">${j.subtitle}</div>
-      </div>
-      <div class="issue-cover-img">
-        <img src="./assets/img/hero-architecture.jpg" alt="${j.name} ${j.currentIssueTitle}" />
-      </div>
-      <div class="issue-cover-foot">
-        <span>${j.currentIssueTitle}</span>
-        <span>${lang === 'ru' ? 'ЦСПП · МОСКВА' : 'CSPF · MOSCOW'}</span>
-      </div>
+    <div class="issue-cover-real ${coverMod}" style="${compact ? 'width:196px;' : ''}">
+      <img src="./assets/img/cover-kontekst-2027-1.jpg" alt="${j.name} — ${j.currentIssueTitle}" />
     </div>
   `;
 }
