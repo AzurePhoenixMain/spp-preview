@@ -268,6 +268,7 @@ function renderCenterHero() {
   if (c === 'c1') {
     return `
       <section class="hero-c1">
+        <div class="hero-c1-edge-accent" aria-hidden="true"></div>
         <div class="wrap hero-c1-grid">
           <div class="hero-c1-left">
             <div class="eyebrow">${CENTER_DATA.heroKicker}</div>
@@ -280,9 +281,7 @@ function renderCenterHero() {
             </div>
           </div>
           <div class="hero-c1-right">
-            <img src="./assets/img/hero-architecture.jpg" alt="Научный центр в Москве" class="bw-photo" />
-            <div class="hero-c1-slash"></div>
-            <div class="hero-c1-slash-hairline"></div>
+            <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография и линия прогнозирования" class="hero-cartography-img" />
           </div>
         </div>
       </section>
@@ -306,13 +305,11 @@ function renderCenterHero() {
                 </div>
                 <div class="hero-c2-panel-foot">
                   <span class="mono" style="font-size:11px; opacity:0.85;">ОСНОВАН В 2008 ГОДУ<br/>МОСКВА · CENTER-SPP.RU</span>
-                  <span class="hero-c2-bigyear">2026</span>
+                  <span class="hero-c2-bigyear">2027</span>
                 </div>
               </div>
               <div class="hero-c2-media">
-                <img src="./assets/img/hero-architecture.jpg" alt="Классическая университетская архитектура" />
-                <div class="hero-c2-arc"></div>
-                <div class="hero-c2-ring"></div>
+                <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография и линия прогнозирования" />
               </div>
             </div>
           </div>
@@ -324,7 +321,7 @@ function renderCenterHero() {
     return `
       <section>
         <div class="hero-c3-banner">
-          <img src="./assets/img/hero-architecture.jpg" alt="Центр" class="bw-photo" />
+          <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография" />
           <div class="hero-c3-overlay">
             <div class="wrap">
               <div class="hero-c3-plaque">
@@ -369,7 +366,7 @@ function renderCenterHero() {
     return `
       <section>
         <div class="hero-c4">
-          <img src="./assets/img/hero-architecture.jpg" alt="Центр" class="hero-c4-bg" />
+          <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография" class="hero-c4-bg" />
           <div class="hero-c4-scrim"></div>
           <div class="wrap">
             <div class="hero-c4-inner">
@@ -406,7 +403,7 @@ function renderCenterHero() {
           </div>
           <div class="hero-c6-aside">
             <div class="hero-c6-photo-wrap">
-              <img src="./assets/img/hero-architecture.jpg" alt="Архитектура" class="bw-photo" />
+              <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография и линия прогнозирования" class="hero-cartography-img" />
               <div class="hero-c6-photo-bar"></div>
             </div>
             <div style="border-top:1px solid var(--ink); padding-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:14px;">
@@ -494,7 +491,7 @@ function renderCenterScreen() {
                 <button type="button" class="btn btn-outline btn-sm" data-go-screen="journal">Журнал «Контекст» →</button>
               </div>
             </div>
-            <img src="./assets/img/hero-architecture.jpg" alt="Центр" class="bw-photo" style="border:1px solid var(--border); aspect-ratio:16/10; max-height:220px; width:100%; object-fit:cover; object-position:75% center;" />
+            <img src="./assets/img/hero-cartography.jpg" alt="Академическая картография" style="border:1px solid var(--border); background:#F6F4F0; aspect-ratio:16/10; max-height:220px; width:100%; object-fit:contain; object-position:right bottom; mix-blend-mode:multiply;" />
           </section>
 
           <section class="c5-card" id="sec-4">

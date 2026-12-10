@@ -786,7 +786,7 @@ a {
    HERO ARCHITECTURES (CENTER)
    ========================================================================== */
 
-/* C1 Hero: Aligned Neoconstructivist Diagonal Framing MSU Spire */
+/* C1 Hero: Editorial Neoconstructivism + Seamless Engraved Academic Cartography */
 .hero-c1 {
   position: relative;
   overflow: hidden;
@@ -794,15 +794,25 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.hero-c1-edge-accent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 7px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
 .hero-c1-grid {
   display: grid;
-  grid-template-columns: 1.08fr 1.02fr;
-  min-height: 410px;
+  grid-template-columns: 1fr 1.08fr;
+  min-height: 430px;
   align-items: stretch;
 }
 
 .hero-c1-left {
-  padding: 42px 36px 42px 0;
+  padding: 46px 32px 46px 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -836,34 +846,22 @@ a {
 
 .hero-c1-right {
   position: relative;
-  min-height: 320px;
-  max-height: 430px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  min-height: 350px;
+  max-height: 440px;
+  padding-top: 12px;
   overflow: hidden;
 }
 
-.hero-c1-right img {
+.hero-c1-right img,
+.hero-cartography-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 68% center;
-}
-
-.hero-c1-slash {
-  position: absolute;
-  inset: 0;
-  background: var(--accent);
-  clip-path: polygon(86% 0, 100% 0, 100% 100%, 62% 100%);
+  object-fit: contain;
+  object-position: right bottom;
   mix-blend-mode: multiply;
-  opacity: 0.9;
-  pointer-events: none;
-}
-
-.hero-c1-slash-hairline {
-  position: absolute;
-  inset: 0;
-  background: rgba(122, 22, 36, 0.32);
-  clip-path: polygon(81.5% 0, 83% 0, 59% 100%, 57.5% 100%);
-  pointer-events: none;
 }
 
 /* C2 Hero: Oxford Classic Double-Ruled Frame + Bottom Arc (Spire Unobstructed) */
@@ -936,15 +934,18 @@ a {
 .hero-c2-media {
   position: relative;
   overflow: hidden;
-  background: #EAE2D5;
+  background: #F4EFE5;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
 .hero-c2-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 72% 25%;
-  filter: grayscale(100%) sepia(14%) contrast(1.06);
+  object-fit: contain;
+  object-position: right bottom;
+  mix-blend-mode: multiply;
 }
 
 .hero-c2-arc {
@@ -1268,16 +1269,18 @@ a {
 .hero-c6-photo-wrap {
   position: relative;
   border: 1px solid var(--ink);
+  background: #FAF9F6;
   overflow: hidden;
-  aspect-ratio: 16 / 9;
-  max-height: 240px;
+  aspect-ratio: 16 / 10;
+  max-height: 250px;
 }
 
 .hero-c6-photo-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 75% center;
+  object-fit: contain;
+  object-position: right bottom;
+  mix-blend-mode: multiply;
 }
 
 .hero-c6-photo-bar {
@@ -2618,7 +2621,9 @@ a {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
-  .hero-c1-left { padding: 34px 0; }
+  .hero-c1-left { padding: 34px 0 12px; }
+  .hero-c1-right { min-height: 240px; max-height: 300px; padding-top: 0; }
+  .hero-c1-edge-accent { width: 4px; }
   .hero-c6-main { border-right: 0; border-bottom: 1px solid var(--ink); padding: 28px 0; }
   .hero-c6-aside { padding: 24px 0; }
   .journal-hero-c6 > div { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--ink); }
@@ -2697,8 +2702,9 @@ a {
   grid-template-columns: minmax(0, 1fr) !important;
 }
 
-.stage.is-mobile .hero-c1-left { padding: 28px 0; }
-.stage.is-mobile .hero-c1-right { min-height: 220px; }
+.stage.is-mobile .hero-c1-left { padding: 28px 0 12px; }
+.stage.is-mobile .hero-c1-right { min-height: 230px; max-height: 260px; padding-top: 0; }
+.stage.is-mobile .hero-c1-edge-accent { width: 4px; }
 .stage.is-mobile .hero-c2-panel { padding: 26px 20px; }
 .stage.is-mobile .hero-c2-media { min-height: 200px; }
 .stage.is-mobile .journal-hero-c2-left { padding: 24px 20px; }
